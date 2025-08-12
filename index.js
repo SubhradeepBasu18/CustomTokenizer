@@ -105,3 +105,5 @@ saveVocab('vocabulary.json');
 
 const decoded = decode(encoded);
 console.log("Decoded: ", decoded);
+
+export { tokenize, encode, decode, saveVocab, updateVocabWithNewWords };
