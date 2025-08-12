@@ -84,7 +84,7 @@ function decode(tokenIds) {
 function saveVocab(filename) {
     const vocab = { tokenToId, idToToken };
     fs.writeFileSync(filename, JSON.stringify(vocab, null, 2), 'utf-8');
-    console.log(`Vocabulary saved to ${filename}`);
+    // console.log(`Vocabulary saved to ${filename}`);
 }
 
 // Test the tokenizer with a sample corpus
@@ -99,11 +99,11 @@ updateVocabWithNewWords(corpus);
 // saveVocab('vocabulary.json');
 
 const encoded = encode("Hello Earth, I am a Human being.");
-console.log("Encoded: ", encoded);
+// console.log("Encoded: ", encoded);
 
 saveVocab('vocabulary.json');
 
 const decoded = decode(encoded);
-console.log("Decoded: ", decoded);
+// console.log("Decoded: ", decoded);
 
-export { tokenize, encode, decode, saveVocab, updateVocabWithNewWords };
+export { tokenize, encode, decode, saveVocab, updateVocabWithNewWords, initializeVocab };
